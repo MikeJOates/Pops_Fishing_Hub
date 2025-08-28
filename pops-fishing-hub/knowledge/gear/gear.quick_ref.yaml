@@ -1,0 +1,59 @@
+id: "gear.quick_ref"
+version: "1.0"
+last_updated: "2025-08-27"
+
+rod_reel_pairings:
+  - target: "Perch (ice)"
+    rod: "28–32\" light"
+    reel: "1000–2500 spinning"
+    line: "4 lb mono/fluoro"
+  - target: "Lake Trout/Whitefish (ice)"
+    rod: "36–42\" medium to med-heavy"
+    reel: "2500–3000 spinning"
+    line: "braid main"
+  - target: "Smallmouth (summer)"
+    rod: "6’10\"–7’2\" medium spinning (finesse); 7’+ baitcaster (power)"
+    reel: "spinning/baitcast per technique"
+    line: "braid + fluoro leader"
+  - target: "Pike/Walleye"
+    rod: "medium-heavy setups"
+    reel: "spinning or baitcast"
+    line: "fluoro leaders for walleye; heavier leaders for pike"
+
+line_leader_matrix:
+  - target: "Perch"
+    mainline: "6 lb braid"
+    leader: "4 lb fluoro"
+    knots: ["FG", "Double Uni"]
+  - target: "Lake Trout/Whitefish"
+    mainline: "15 lb braid"
+    leader: "10–12 lb fluoro"
+    knots: ["FG", "Alberto"]
+  - target: "Pike"
+    mainline: "30 lb braid"
+    leader: "30–40 lb fluoro/wire"
+    knots: ["FG", "Crimp"]
+
+knots:
+  - name: "FG"
+    notes: "Best braid-to-fluoro; strong, low-profile."
+  - name: "Alberto"
+    notes: "Fast alternative; good for ice-shack tying."
+  - name: "Palomar"
+    notes: "Quick and reliable for most lures."
+
+lure_box_always_pack:
+  - "jigging spoons"
+  - "tungsten jigs"
+  - "soft plastics"
+  - "lipless cranks"
+  - "small jerkbaits (bass)"
+  - "spinnerbaits/spoons (pike)"
+
+troubleshooting:
+  - issue: "Line twist"
+    fix: "Use swivels; manually flip bail."
+  - issue: "Drag inconsistency"
+    fix: "Clean/lube drag washers."
+  - issue: "Missed hooksets"
+    fix: "Downsize or sharpen hooks."

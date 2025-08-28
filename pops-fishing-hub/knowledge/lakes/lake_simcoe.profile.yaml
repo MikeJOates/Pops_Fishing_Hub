@@ -1,0 +1,24 @@
+id: "lake.simcoe"
+name: "Lake Simcoe"
+areas:
+  - { name: "Kempenfelt Bay", traits: ["60–120+ ft", "deep basin", "trout/whitefish", "suspended schools"] }
+  - { name: "Cooks Bay", traits: ["shallow/weedy", "perch/pike/largemouth", "ice huts common"] }
+  - { name: "Lefroy & South Shore", traits: ["perch+pike mix", "transitions to deeper water"] }
+  - { name: "Oro Lines", traits: ["ice access", "wind-exposed", "pressure crack shifts"] }
+  - { name: "Georgina side", traits: ["late-ice perch", "slush/deteriorating ice risk"] }
+
+seasonal_patterns:
+  ice_up: ["perch/pike shallow weedy bays", "whitefish/lakers deeper but near shore breaks"]
+  mid_winter: ["fish slide deeper", "trout/whitefish suspend", "perch school tight"]
+  late_ice: ["perch push shallower (oxygen)", "pike activity spike"]
+  spring_post_ice: ["bass closed", "pike/walleye vary — verify regs", "panfish near shore"]
+  summer: ["thermocline", "trout/whitefish below it", "bass/pike on weed edges"]
+  fall_transition: ["bait migrations", "smallmouth on deeper shoals", "wind concentrates bites"]
+
+wind_access_notes:
+  - "West winds stack ice/cracks along Oro."
+  - "Cooks Bay slush issues after heavy snow."
+  - "Kempenfelt early ice can be thin and clear—check often."
+
+local_tips:
+  - "If marks follow but won’t hit, extend pauses by 5–10s for trout/whitefish."

@@ -1,0 +1,37 @@
+version: "2.0.0"
+last_updated: "2025-08-27"
+regions: ["Barrie, Ontario", "Lake Simcoe", "Georgian Bay"]
+
+species:
+  - "knowledge/species/species.perch.yaml"
+  - "knowledge/species/species.lake_trout.yaml"
+  - "knowledge/species/species.whitefish.yaml"
+  - "knowledge/species/species.smallmouth.yaml"
+  - "knowledge/species/species.northern_pike.yaml"
+  - "knowledge/species/species.walleye.yaml"
+
+lakes:
+  - "knowledge/lakes/lake_simcoe.md"
+  - "knowledge/lakes/lake_simcoe.profile.yaml"
+
+gear:
+  - "knowledge/gear/gear.quick_ref.yaml"
+
+sonar:
+  - "knowledge/sonar/sonar_cameras_2025.json"
+
+regs:
+  - "knowledge/regs/zone16_2025.md"
+  - "knowledge/regs/mnrf_links.json"
+
+safety:
+  - "knowledge/safety/ice_fishing_checks.md"
+  - "knowledge/safety/safety.ice.yaml"
+
+maintenance:
+  - "knowledge/maintenance/maintenance.quickref.md"
+  - "knowledge/maintenance/maintenance.checks.yaml"
+
+fieldnotes:
+  - "knowledge/fieldnotes/fieldnotes.2025-08.raw.md"
+  - "knowledge/fieldnotes/fieldnotes.2025-08.yaml"

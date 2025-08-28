@@ -1,0 +1,14 @@
+id: "species.northern_pike"
+common_name: "Northern Pike"
+region_focus: ["Lake Simcoe", "Cooks Bay", "South Shore"]
+version: "1.0"
+last_updated: "2025-08-27"
+
+when: "Year-round; strong early ice and spring"
+where: ["weedy bays", "edges of flats"]
+rig_lure: ["spoons", "spinners", "jerkbaits", "deadbait on quick-strike rigs"]
+line_leader: { leader: "20–40 lb fluorocarbon or wire", mainline: "braid" }
+cadence: ["erratic pulls for artificials", "stationary for bait"]
+find_pattern: "Ambush edges; holes in weedbeds."
+local_tips:
+  - "Often aggressive right after a front."

@@ -1,0 +1,12 @@
+id: "safety.ice"
+principles:
+  - "Ice is never guaranteed safe."
+  - "Use a spud bar every few steps early season."
+  - "Travel with a partner and share float plans."
+thickness_guidance:
+  - "Clear ice > white/slush ice."
+  - "Early travel requires conservative thresholds."
+  - "Snow cover insulates and weakens ice."
+pre_trip_checklist: ["picks", "rope", "cleats", "float suit", "first aid", "charged sonar/camera", "heater", "CO monitor"]
+hut_setup: ["ventilation with fuel heaters", "mark hut with name/ID if required"]
+emergency_basics: ["spread arms", "kick and slide out", "crawl flat", "call 911", "avoid re-entry to thin area"]

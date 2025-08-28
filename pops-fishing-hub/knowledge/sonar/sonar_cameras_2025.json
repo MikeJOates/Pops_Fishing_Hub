@@ -1,0 +1,42 @@
+{
+  "title": "Sonar & Cameras — Buyer’s Guide 2025",
+  "region": "Barrie, Ontario (Lake Simcoe / Georgian Bay)",
+  "version": "1.0",
+  "last_updated": "2025-08-27",
+  "tiers": [
+    {
+      "tier": "GOOD",
+      "type": "Portable flasher",
+      "pros": ["reliable", "simple", "affordable"],
+      "cons": ["limited detail"]
+    },
+    {
+      "tier": "BETTER",
+      "type": "LCD/graph with GPS/history",
+      "pros": ["more detail", "navigation + history"],
+      "cons": ["higher cost", "more battery draw"]
+    },
+    {
+      "tier": "BEST",
+      "type": "Forward-facing/active imaging",
+      "pros": ["track fish movement in real time"],
+      "cons": ["highest cost", "steeper learning curve"]
+    }
+  ],
+  "features_that_matter": [
+    "cone angle (narrow=deep focus, wide=shallow coverage)",
+    "target separation (perch schools vs trout arcs)",
+    "battery runtime in cold",
+    "transducer arm stability in huts"
+  ],
+  "simcoe_notes": [
+    "Deep trout/whitefish: zoom mode is critical.",
+    "Perch flats: wide cone shows more school movement.",
+    "Camera vs sonar: cameras are great for kids/beginners; sonar is more efficient."
+  ],
+  "quick_picks": {
+    "entry": "Compact flasher (easy carry, strong battery).",
+    "mid": "GPS/graph combo with Navionics maps.",
+    "high": "Forward-facing sonar + mapping for trout/whitefish."
+  }
+}

@@ -1,0 +1,14 @@
+id: "species.whitefish"
+common_name: "Whitefish"
+region_focus: ["Lake Simcoe", "Kempenfelt Bay"]
+version: "1.0"
+last_updated: "2025-08-27"
+
+when: "Similar to lake trout timeframe; more bottom-oriented"
+where: ["60–90 ft", "mud flats and breaks"]
+rig_lure: ["Meegs", "spoons", "small plastics", "tipped jigs"]
+line_leader: { mainline: "6–10 lb braid", leader: "fluorocarbon" }
+cadence: ["subtle bottom taps", "short lifts", "watch for soft takes"]
+find_pattern: "Look for marks tight to bottom."
+local_tips:
+  - "They can inhale a bait—watch for slack line."

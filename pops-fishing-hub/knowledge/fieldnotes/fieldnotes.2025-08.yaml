@@ -1,0 +1,18 @@
+id: "fieldnotes.2025-08"
+month: "2025-08"
+quick_wins:
+  - { date: "2025-08-20", species: "smallmouth", pattern: "jerkbait", depth_ft: "12–15", structure: "rocky shoal" }
+  - { date: "2025-08-25", species: "perch", pattern: "downsized jig", location_hint: "weed edge" }
+patterns:
+  - "Windy points concentrate smallmouth."
+  - "Cloud cover extends evening bite windows."
+tackle_tweaks:
+  - "Lighter fluorocarbon for finicky bass increased bites."
+  - "Shorter deadstick leader improved perch hookups."
+to_test:
+  - "Early morning topwater for pike in Cooks."
+  - "White tube vs swimbait side-by-side for trout."
+conditions:
+  weather: "hot, stable high pressure"
+  water_temp_f: 72
+  outcome: "mixed; better in wind"

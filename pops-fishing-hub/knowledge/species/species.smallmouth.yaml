@@ -1,0 +1,14 @@
+id: "species.smallmouth"
+common_name: "Smallmouth Bass"
+region_focus: ["Lake Simcoe", "Georgian Bay"]
+version: "1.0"
+last_updated: "2025-08-27"
+
+when: "Open water; summer/fall prime"
+where: ["rocky shoals", "drop-offs", "deep humps"]
+rig_lure: ["tubes", "jerkbaits", "drop-shot", "cranks"]
+line_leader: { leader: "8–12 lb fluorocarbon", mainline: "braid" }
+cadence: ["jerks with long pauses", "slow drag tubes"]
+find_pattern: "Follow bait migrations in fall."
+local_tips:
+  - "Windy points often concentrate bigger fish."

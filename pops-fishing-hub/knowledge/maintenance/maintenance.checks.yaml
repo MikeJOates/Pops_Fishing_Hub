@@ -1,0 +1,13 @@
+id: "maintenance.quick_checks"
+reels:
+  cadence: ["wipe after each trip", "oil/lube every 20–30 outings", "deep clean annually"]
+line:
+  braid: ["flip spool yearly", "replace every 2–3 seasons"]
+  fluoro: ["replace leaders regularly", "inspect for nicks"]
+  mono: ["check memory/coil", "replace yearly"]
+hooks: ["sharpen before ice", "replace rusty/bent"]
+auger:
+  general: ["keep blades sharp", "use blade cover"]
+  electric: ["store batteries warm", "charge monthly"]
+  gas: ["run carb dry at season end"]
+storage: ["loosen drag", "vertical rod storage", "electronics indoors"]

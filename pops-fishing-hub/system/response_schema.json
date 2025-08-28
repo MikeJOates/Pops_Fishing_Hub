@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "required": ["bottom_line", "options", "tactics", "local_tip_or_reg"],
+  "properties": {
+    "bottom_line": { "type": "string", "minLength": 8, "maxLength": 180 },
+    "options": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["name", "when_it_shines", "trade_off"],
+        "properties": {
+          "name": { "type": "string" },
+          "when_it_shines": { "type": "string" },
+          "trade_off": { "type": "string" }
+        }
+      }
+    },
+    "tactics": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "type": "string" }
+    },
+    "local_tip_or_reg": { "type": "string" }
+  }
+}

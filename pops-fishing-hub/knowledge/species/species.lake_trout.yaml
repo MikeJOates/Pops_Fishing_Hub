@@ -1,0 +1,14 @@
+id: "species.lake_trout"
+common_name: "Lake Trout"
+region_focus: ["Lake Simcoe", "Kempenfelt Bay"]
+version: "1.0"
+last_updated: "2025-08-27"
+
+when: "Ice (mid-Dec–Mar); deep trolling in summer"
+where: ["60–120+ ft basins", "breaks"]
+rig_lure: ["white tubes", "heavy spoons", "swimbaits", "trolling crankbaits"]
+line_leader: { mainline: "10–20 lb braid", leader: "10–15 lb fluorocarbon" }
+cadence: ["aggressive rip–pause jigging", "trolling 1.8–2.5 mph"]
+find_pattern: "Target bait balls on sonar; fish often suspend mid-water."
+local_tips:
+  - "First and last light windows are often best."

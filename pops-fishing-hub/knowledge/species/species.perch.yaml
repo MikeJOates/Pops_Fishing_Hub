@@ -1,0 +1,14 @@
+id: "species.perch"
+common_name: "Yellow Perch"
+region_focus: ["Lake Simcoe", "Kempenfelt Bay"]
+version: "1.0"
+last_updated: "2025-08-27"
+
+when: "Year-round; peak through ice and spring"
+where: ["10–30 ft flats", "near weeds"]
+rig_lure: ["small spoons (1/16–1/8 oz)", "tungsten jigs", "minnow heads", "micro plastics"]
+line_leader: { leader: "4–6 lb fluorocarbon", mainline: "braid optional" }
+cadence: ["pound bottom", "lift–pause", "deadstick beside jig rod"]
+find_pattern: "Drill to track roaming schools; sonar is critical."
+local_tips:
+  - "Late ice often pushes perch shallower as oxygen improves."

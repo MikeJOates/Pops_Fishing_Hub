@@ -1,0 +1,14 @@
+id: "species.walleye"
+common_name: "Walleye"
+region_focus: ["Lake Simcoe"]
+version: "1.0"
+last_updated: "2025-08-27"
+
+when: "Open water and ice; narrow bite windows"
+where: ["edges of flats", "shoals", "low light periods"]
+rig_lure: ["Jigging Raps", "spoons", "minnow rigs"]
+line_leader: { leader: "8–12 lb fluorocarbon" }
+cadence: ["short snaps", "controlled drops"]
+find_pattern: "Evening and dawn best; cloudy days extend the window."
+local_tips:
+  - "A subtle glow on lures can trigger strikes under ice."
